@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
-"easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported","Nov 30, 2026",Data Breach / Cloud Security
-"⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle","Nov 30, 2026",Cybersecurity News / Hacking
-Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials,"Nov 30, 2026",Vulnerability / Privilege Escalation
-7 Cloud Incident Response Resources in One Download,,Incident Response / Cloud Security
-ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks,"Nov 30, 2026",Penetration Testing / Artificial Intelligence
-Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry,"Nov 30, 2026",Vulnerability / Application Security
+WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread,"Dec 01, 2026",Mobile Security / Vulnerability
+Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot,"Dec 01, 2026",Vulnerability / Firmware Security
+Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys,"Dec 01, 2026",Vulnerability / Artificial Intelligence
+The CTO's Guide to AI Coding Agents,,AI Coding / Cyber Security
+"Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures","Dec 01, 2026",Malware / Cybercrime
+3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control,"Dec 01, 2026",
 From Scattered Spider to Silk Typhoon: The Top 9 Active Threats of 2026,,Threat Intelligence
-Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money,"Nov 30, 2026",Mobile Security / Artificial Intelligence
-Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic,"Nov 30, 2026",Network Security / Vulnerability
-pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts,"Nov 28, 2026",Password Management / Cyber Attack
-Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign,"Nov 27, 2026",Cyber Espionage / Government Security
-Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control,"Nov 27, 2026",Malware / Social Engineering
-How to Keep Your Security Picture Current When Attackers Move at AI Speed,"Nov 27, 2026",Risk Management / Security Automation
-Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware,"Nov 27, 2026",
-Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators,"Nov 27, 2026",Artificial Intelligence / Cyber Attacks
-Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access,"Nov 27, 2026",Zero-Day / Vulnerability
-"ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories","Nov 26, 2026",Hacking News / Cybersecurity News
-"North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware","Nov 26, 2026",Malware / Blockchain
+ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets,"Dec 01, 2026",Vulnerability / Artificial Intelligence
+New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners,"Dec 01, 2026",Cyber Espionage / Malware
+USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login,"Dec 01, 2026",Linux / Vulnerability
+Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack,"Dec 01, 2026",Cyber Attack / Artificial Intelligence
+Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution,"Dec 01, 2026",Web Security / Cyber Attack
+Google to Let Users Stop AI Training on Their Data Without Losing Search History,"Dec 01, 2026",Data Privacy / Artificial Intelligence
+Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws,"Dec 01, 2026",Web Security / Vulnerability
+"Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical","Dec 01, 2026",Cryptography / Artificial Intelligence
+New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware,"Nov 30, 2026",Artificial Intelligence / Hardware Security
+GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps,"Nov 30, 2026",Malware / Cybercrime
+"easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported","Nov 30, 2026",Data Breach / Cloud Security
