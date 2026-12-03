@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction,"Dec 02, 2026",Vulnerability / Mobile Security
+HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access,"Dec 02, 2026",Vulnerability / Enterprise Security
+New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation,"Dec 02, 2026",
+The CTO's Guide to AI Coding Agents,,AI Coding / Cyber Security
+Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI,"Dec 02, 2026",Cybersecurity Training / Enterprise Security
+New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens,"Dec 02, 2026",Mobile Security / Cybercrime
+From Scattered Spider to Silk Typhoon: The Top 9 Active Threats of 2026,,Threat Intelligence
+Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes,"Dec 02, 2026",Cyber Attack / Artificial Intelligence
 WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread,"Dec 01, 2026",Mobile Security / Vulnerability
 Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot,"Dec 01, 2026",Vulnerability / Firmware Security
 Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys,"Dec 01, 2026",Vulnerability / Artificial Intelligence
-The CTO's Guide to AI Coding Agents,,AI Coding / Cyber Security
 "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures","Dec 01, 2026",Malware / Cybercrime
 3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control,"Dec 01, 2026",
-From Scattered Spider to Silk Typhoon: The Top 9 Active Threats of 2026,,Threat Intelligence
 ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets,"Dec 01, 2026",Vulnerability / Artificial Intelligence
 New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners,"Dec 01, 2026",Cyber Espionage / Malware
 USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login,"Dec 01, 2026",Linux / Vulnerability
 Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack,"Dec 01, 2026",Cyber Attack / Artificial Intelligence
 Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution,"Dec 01, 2026",Web Security / Cyber Attack
-Google to Let Users Stop AI Training on Their Data Without Losing Search History,"Dec 01, 2026",Data Privacy / Artificial Intelligence
-Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws,"Dec 01, 2026",Web Security / Vulnerability
-"Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical","Dec 01, 2026",Cryptography / Artificial Intelligence
-New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware,"Nov 30, 2026",Artificial Intelligence / Hardware Security
-GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps,"Nov 30, 2026",Malware / Cybercrime
-"easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported","Nov 30, 2026",Data Breach / Cloud Security
