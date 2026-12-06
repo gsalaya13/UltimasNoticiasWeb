@@ -1,11 +1,13 @@
 Noticia,Fecha_Publicacion,Hashtags
+OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing,"Dec 05, 2026",Cryptography / Artificial Intelligence
+FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,"Dec 05, 2026",Cyber Attack / Artificial Intelligence
 Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns,"Dec 05, 2026",Cryptography / Browser Security
+The CTO's Guide to AI Coding Agents,,AI Coding / Cyber Security
 The State of Cybersecurity in the Age of AI,"Dec 05, 2026",Security Operations / Enterprise Security
 Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks,"Dec 05, 2026",Cyber Attacks / Vulnerability
-The CTO's Guide to AI Coding Agents,,AI Coding / Cyber Security
+Your AI Agents Passed Review. Then They Changed. Here's How to Catch It.,,AI Security
 Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months,"Dec 05, 2026",Spyware / Mobile Security
 CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation,"Dec 05, 2026",Vulnerability / API Security
-Your AI Agents Passed Review. Then They Changed. Here's How to Catch It.,,AI Security
 Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin,"Dec 04, 2026",Malware / Cyber Espionage
 "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers","Dec 04, 2026",Cyber Espionage / Threat Intelligence
 Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data,"Dec 04, 2026",Cloud Security / Artificial Intelligence
@@ -15,5 +17,3 @@ New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password R
 Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign,"Dec 04, 2026",Vulnerability / Cyber Attack
 Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets,"Dec 03, 2026",
 "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories","Dec 03, 2026",Hacking News / Cybersecurity
-Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password,"Dec 03, 2026",
-8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware,"Dec 03, 2026",Malware / Supply Chain Security
