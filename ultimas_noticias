@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation,"Dec 10, 2026",Network Security / Vulnerability
+Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls,"Dec 10, 2026",Network Security / Vulnerability
+"ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories","Dec 10, 2026",Hacking News / Cybersecurity
+Ship Fast. Fix What's Exploitable.,,Software Security / DevSecOps
+Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws,"Dec 10, 2026",Software Security / Vulnerability
+Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace,"Dec 10, 2026",Linux / Vulnerability
+"Webinar: How Do Attackers Get In? What 20,000+ Public Breaches Tell Us",,Enterprise Security
+"Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts","Dec 10, 2026",Web Security / Vulnerability
+The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It,"Dec 10, 2026",Endpoint Security / Threat Detection
+Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs,"Dec 10, 2026",Artificial Intelligence / Malware
+Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups,"Dec 10, 2026",Web Security / Vulnerability
+Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw,"Dec 10, 2026",Cyber Attack / Vulnerability
+"F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability","Dec 10, 2026",Network Security / Vulnerability
+Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access,"Dec 10, 2026",Email Security / Vulnerability
 Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign,"Dec 09, 2026",Cyber Espionage / Phishing
 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian,"Dec 09, 2026",Linux / Vulnerability
 New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs,"Dec 09, 2026",Operational Technology / Critical Infrastructure
-Ship Fast. Fix What's Exploitable.,,Software Security / DevSecOps
 Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root,"Dec 09, 2026",
-The Top 5 Predictions for AI Penetration Testing in 2027,"Dec 09, 2026",AI Penetration Testing
-"Webinar: How Do Attackers Get In? What 20,000+ Public Breaches Tell Us",,Enterprise Security
-Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure,"Dec 09, 2026",
-Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts,"Dec 09, 2026",Supply Chain Security / Vulnerability
-IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers,"Dec 09, 2026",Vulnerability / Web Security
-Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request,"Dec 09, 2026",Vulnerability / Windows Security
-"Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them","Dec 09, 2026",Windows Security / Vulnerability
-"Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login","Dec 09, 2026",Enterprise Security / Vulnerability
-Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography,"Dec 09, 2026",Artificial Intelligence / Quantum Computing
-531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories,"Dec 08, 2026",Artificial Intelligence / Data Security
-Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack,"Dec 08, 2026",Penetration Testing / Artificial Intelligence
-"Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident","Dec 08, 2026",Cloud Security / Cloud Computing
-5 AI Attacks of 2026: What to Test on Your Website Now,"Dec 08, 2026",Agentic AI / Cyber Attack
