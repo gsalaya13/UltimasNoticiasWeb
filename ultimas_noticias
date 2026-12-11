@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data,"Dec 11, 2026",Vulnerability / Windows Security
+"Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers","Dec 11, 2026",Vulnerability / Windows Security
+Inside Pentera Apps: How an AI Agent Reasons Through an Attack,"Dec 11, 2026",Application Security / Vulnerability
+Ship Fast. Fix What's Exploitable.,,Software Security / DevSecOps
+"GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories","Dec 11, 2026",Data Breach / Software Security
+"SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit","Dec 11, 2026",Vulnerability / Cyber Espionage
+"Webinar: How Do Attackers Get In? What 20,000+ Public Breaches Tell Us",,Enterprise Security
+"GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls","Dec 11, 2026",Artificial Intelligence / DevSecOps
+Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates,"Dec 11, 2026",Mobile Security / Spyware
+Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass,"Dec 11, 2026",Network Security / Vulnerability
+Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud,"Dec 11, 2026",Browser Security / Banking Security
+Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability,"Dec 11, 2026",
 Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation,"Dec 10, 2026",Network Security / Vulnerability
 Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls,"Dec 10, 2026",Network Security / Vulnerability
 "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories","Dec 10, 2026",Hacking News / Cybersecurity
-Ship Fast. Fix What's Exploitable.,,Software Security / DevSecOps
 Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws,"Dec 10, 2026",Software Security / Vulnerability
 Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace,"Dec 10, 2026",Linux / Vulnerability
-"Webinar: How Do Attackers Get In? What 20,000+ Public Breaches Tell Us",,Enterprise Security
 "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts","Dec 10, 2026",Web Security / Vulnerability
-The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It,"Dec 10, 2026",Endpoint Security / Threat Detection
-Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs,"Dec 10, 2026",Artificial Intelligence / Malware
-Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups,"Dec 10, 2026",Web Security / Vulnerability
-Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw,"Dec 10, 2026",Cyber Attack / Vulnerability
-"F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability","Dec 10, 2026",Network Security / Vulnerability
-Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access,"Dec 10, 2026",Email Security / Vulnerability
-Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign,"Dec 09, 2026",Cyber Espionage / Phishing
-26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian,"Dec 09, 2026",Linux / Vulnerability
-New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs,"Dec 09, 2026",Operational Technology / Critical Infrastructure
-Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root,"Dec 09, 2026",
