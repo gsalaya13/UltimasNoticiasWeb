@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication,"Dec 14, 2026",Email Security / Cybercrime
+"Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown","Dec 14, 2026",Ransomware / Cybercrime
+"⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More","Dec 14, 2026",Cybersecurity News / Hacking
+Employers Are Hiring for 4 AI Security Titles Now. Do Your Skills Fit?,,AI Cybersecurity
+Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks,"Dec 14, 2026",Mobile Security / Spyware
+Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS,"Dec 14, 2026",Supply Chain Security / Malware
+How Real MSPs Scaled Revenue and Cut Tool Sprawl with Kaseya,,Cyber Resilience / Managed Services
+Your CI/CD Pipeline Has Production Access. Who Controls It?,"Dec 14, 2026",DevSecOps / CI/CD Security
+Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows,"Dec 14, 2026",Endpoint Security / Malware
+Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers,"Dec 14, 2026",Web Security / Blockchain
+"India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027","Dec 14, 2026",Mobile Security / Cybercrime
+Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex,"Dec 14, 2026",Vulnerability / Artificial Intelligence
+Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches,"Dec 14, 2026",Threat Intelligence / Vulnerability
 China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200,"Dec 13, 2026",Cyber Espionage / Windows Security
 Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps,"Dec 12, 2026",Vulnerability / Cryptocurrency
 HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline,"Dec 12, 2026",Incident Response / Cloud Security
-Ship Fast. Fix What's Exploitable.,,Software Security / DevSecOps
 NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access,"Dec 12, 2026",Vulnerability / Web Security
 Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory,"Dec 12, 2026",Malware / Cyber Espionage
-"Webinar: How Do Attackers Get In? What 20,000+ Public Breaches Tell Us",,Enterprise Security
-Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data,"Dec 11, 2026",Vulnerability / Windows Security
-"Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers","Dec 11, 2026",Vulnerability / Windows Security
-Inside Pentera Apps: How an AI Agent Reasons Through an Attack,"Dec 11, 2026",Application Security / Vulnerability
-"GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories","Dec 11, 2026",Data Breach / Software Security
-"SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit","Dec 11, 2026",Vulnerability / Cyber Espionage
-"GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls","Dec 11, 2026",Artificial Intelligence / DevSecOps
-Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates,"Dec 11, 2026",Mobile Security / Spyware
-Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass,"Dec 11, 2026",Network Security / Vulnerability
-Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud,"Dec 11, 2026",Browser Security / Banking Security
-Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability,"Dec 11, 2026",
-Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation,"Dec 10, 2026",Network Security / Vulnerability
