@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection,"Dec 16, 2026",Cyber Espionage / Threat Intelligence
+Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key,"Dec 16, 2026",DevSecOps / Supply Chain Security
+Rebuild the planet,"Dec 16, 2026",Software Security / Vulnerability Research
+Employers Are Hiring for 4 AI Security Titles Now. Do Your Skills Fit?,,AI Cybersecurity
+GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images,"Dec 16, 2026",Vulnerability / DevSecOps
+Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts,"Dec 16, 2026",Vulnerability / Enterprise Security
+How Real MSPs Scaled Revenue and Cut Tool Sprawl with Kaseya,,Cyber Resilience / Managed Services
+New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data,"Dec 16, 2026",Cyber Warfare / Threat Intelligence
+24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login,"Dec 16, 2026",Vulnerability / Database Security
+CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks,"Dec 16, 2026",Vulnerability / Artificial Intelligence
 Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs,"Dec 15, 2026",Supply Chain Security / DevSecOps
 Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC,"Dec 15, 2026",Cryptography / Cryptocurrency
 Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses,"Dec 15, 2026",Vulnerability / Privacy
-Employers Are Hiring for 4 AI Security Titles Now. Do Your Skills Fit?,,AI Cybersecurity
 2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027,"Dec 15, 2026",Threat Intelligence / Security Operations
 "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack","Dec 15, 2026",Vulnerability / Artificial Intelligence
-How Real MSPs Scaled Revenue and Cut Tool Sprawl with Kaseya,,Cyber Resilience / Managed Services
 Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands,"Dec 15, 2026",AI Security / DevSecOps
 Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers,"Dec 15, 2026",Vulnerability / Threat Intelligence
 "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes","Dec 15, 2026",Browser Security / Malware
-Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication,"Dec 14, 2026",Email Security / Cybercrime
-"Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown","Dec 14, 2026",Ransomware / Cybercrime
-"⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More","Dec 14, 2026",Cybersecurity News / Hacking
-Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks,"Dec 14, 2026",Mobile Security / Spyware
-Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS,"Dec 14, 2026",Supply Chain Security / Malware
-Your CI/CD Pipeline Has Production Access. Who Controls It?,"Dec 14, 2026",DevSecOps / CI/CD Security
-Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows,"Dec 14, 2026",Endpoint Security / Malware
-Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers,"Dec 14, 2026",Web Security / Blockchain
