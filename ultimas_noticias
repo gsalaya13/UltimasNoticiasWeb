@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+"To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17","Dec 17, 2026",Vulnerability / Web Security
+Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs,"Dec 17, 2026",Email Security / Vulnerability
+Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing,"Dec 17, 2026",Cyber Espionage / Cybercrime
+"Prompt Injection, Agent Abuse, ML Detection: 40 SANS AI Courses in One List",,Cybersecurity Certifications
+Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools,"Dec 17, 2026",Cyber Attack / Data Breach
+Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data,"Dec 17, 2026",Vulnerability / Web Security
+How Real MSPs Scaled Revenue and Cut Tool Sprawl with Kaseya,,Cyber Resilience / Managed Services
+Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching,"Dec 17, 2026",Vulnerability / Network Security
+New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions,"Dec 16, 2026",Linux / Vulnerability
+Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls,"Dec 16, 2026",Network Security / Vulnerability
+Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself,"Dec 16, 2026",Mobile Security / Malware
+"Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens","Dec 16, 2026",Supply Chain Security / DevSecOps
 New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection,"Dec 16, 2026",Cyber Espionage / Threat Intelligence
 Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key,"Dec 16, 2026",DevSecOps / Supply Chain Security
 Rebuild the planet,"Dec 16, 2026",Software Security / Vulnerability Research
-Employers Are Hiring for 4 AI Security Titles Now. Do Your Skills Fit?,,AI Cybersecurity
 GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images,"Dec 16, 2026",Vulnerability / DevSecOps
 Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts,"Dec 16, 2026",Vulnerability / Enterprise Security
-How Real MSPs Scaled Revenue and Cut Tool Sprawl with Kaseya,,Cyber Resilience / Managed Services
 New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data,"Dec 16, 2026",Cyber Warfare / Threat Intelligence
-24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login,"Dec 16, 2026",Vulnerability / Database Security
-CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks,"Dec 16, 2026",Vulnerability / Artificial Intelligence
-Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs,"Dec 15, 2026",Supply Chain Security / DevSecOps
-Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC,"Dec 15, 2026",Cryptography / Cryptocurrency
-Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses,"Dec 15, 2026",Vulnerability / Privacy
-2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027,"Dec 15, 2026",Threat Intelligence / Security Operations
-"Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack","Dec 15, 2026",Vulnerability / Artificial Intelligence
-Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands,"Dec 15, 2026",AI Security / DevSecOps
-Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers,"Dec 15, 2026",Vulnerability / Threat Intelligence
-"19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes","Dec 15, 2026",Browser Security / Malware
