@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
-"To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17","Dec 17, 2026",Vulnerability / Web Security
-Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs,"Dec 17, 2026",Email Security / Vulnerability
-Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing,"Dec 17, 2026",Cyber Espionage / Cybercrime
+"CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal","Dec 18, 2026",Vulnerability / Network Security
+1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft,"Dec 18, 2026",DevSecOps / Social Engineering
+Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks,"Dec 18, 2026",Vulnerability / Cyber Attack
 "Prompt Injection, Agent Abuse, ML Detection: 40 SANS AI Courses in One List",,Cybersecurity Certifications
-Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools,"Dec 17, 2026",Cyber Attack / Data Breach
-Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data,"Dec 17, 2026",Vulnerability / Web Security
+Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution,"Dec 18, 2026",Vulnerability / Enterprise Security
+SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability,"Dec 18, 2026",Vulnerability / Network Security
 How Real MSPs Scaled Revenue and Cut Tool Sprawl with Kaseya,,Cyber Resilience / Managed Services
-Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching,"Dec 17, 2026",Vulnerability / Network Security
-New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions,"Dec 16, 2026",Linux / Vulnerability
-Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls,"Dec 16, 2026",Network Security / Vulnerability
-Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself,"Dec 16, 2026",Mobile Security / Malware
-"Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens","Dec 16, 2026",Supply Chain Security / DevSecOps
-New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection,"Dec 16, 2026",Cyber Espionage / Threat Intelligence
-Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key,"Dec 16, 2026",DevSecOps / Supply Chain Security
-Rebuild the planet,"Dec 16, 2026",Software Security / Vulnerability Research
-GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images,"Dec 16, 2026",Vulnerability / DevSecOps
-Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts,"Dec 16, 2026",Vulnerability / Enterprise Security
-New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data,"Dec 16, 2026",Cyber Warfare / Threat Intelligence
+Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts,"Dec 18, 2026",Virtualization / Vulnerability
+Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution,"Dec 17, 2026",Vulnerability / Software Security
+"ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories","Dec 17, 2026",Hacking News / Cybersecurity
+"PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module","Dec 17, 2026",Vulnerability / Web Security
+AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment,"Dec 17, 2026",AI Security / Enterprise Security
+AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical,"Dec 17, 2026",Cryptography / Cryptocurrency
+Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests,"Dec 17, 2026",Spyware / Mobile Security
+Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers,"Dec 17, 2026",Cybercrime / Web Security
+When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027,"Dec 17, 2026",Cybersecurity / Security Automation
+Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations,"Dec 17, 2026",Data Privacy / Artificial Intelligence
+"To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17","Dec 17, 2026",Vulnerability / Web Security
