@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure,"Dec 24, 2026",Cloud Security / Vulnerability
+"Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw","Dec 24, 2026",Zero-Day / Vulnerability
+Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server,"Dec 24, 2026",Vulnerability / Network Security
+Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
+Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files,"Dec 24, 2026",Web Security / Cyber Attacks
+"Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner","Dec 23, 2026",Vulnerability / Artificial Intelligence
+Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
+"New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords","Dec 23, 2026",Cybercrime / Malware
+Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords,"Dec 23, 2026",Database Security / Vulnerability
+Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code,"Dec 23, 2026",Vulnerability / Server Security
+Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware,"Dec 23, 2026",Artificial Intelligence / Malware
+DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers,"Dec 23, 2026",Vulnerability / Network Security
+"548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability","Dec 23, 2026",Linux / Vulnerability
+Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach,"Dec 23, 2026",Cloud Security / Data Breach
 Why Helpdesk Verification Has to Work Both Ways,"Dec 23, 2026",AI Security / Enterprise Security
 "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets","Dec 23, 2026",Web Security / Cybercrime
 Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins,"Dec 23, 2026",Cloud Security / Data Breach
-Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
 WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats,"Dec 23, 2026",Encryption / Data Privacy
-Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created,"Dec 23, 2026",Cloud Security / Data Breach
-Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
-"Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes","Dec 22, 2026",Vulnerability / Data Breach
-New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA,"Dec 22, 2026",Phishing / Cybercrime
-Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials,"Dec 22, 2026",Supply Chain Security / Malware
-Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities,"Dec 22, 2026",Artificial Intelligence / Vulnerability Research
-Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym,"Dec 22, 2026",Artificial Intelligence / Offensive Security
-OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access,"Dec 22, 2026",Vulnerability / Network Security
-U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies,"Dec 22, 2026",Cybercrime / Law Enforcement
-Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks,"Dec 22, 2026",Mobile Security / Vulnerability
-Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign,"Dec 22, 2026",Cloud Security / Threat Intelligence
-ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants,"Dec 22, 2026",Cyber Attack / Enterprise Security
-Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365,"Dec 21, 2026",Incident Response / Enterprise Security
