@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords,"Dec 25, 2026",Malware / Cyber Espionage
+"Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track","Dec 25, 2026",Vulnerability / Web Server Security
+iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap,"Dec 25, 2026",Mobile Security / Wireless Security
+Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
+Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL,"Dec 25, 2026",Supply Chain Security / Open Source
+Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian,"Dec 25, 2026",Linux / Supply Chain Attacks
+Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
+PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers,"Dec 24, 2026",Cyber Attacks / Vulnerability
+"Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals","Dec 24, 2026",Web Security / Threat Intelligence
+"ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories","Dec 24, 2026",Hacking News / Cybersecurity
 Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure,"Dec 24, 2026",Cloud Security / Vulnerability
 "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw","Dec 24, 2026",Zero-Day / Vulnerability
 Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server,"Dec 24, 2026",Vulnerability / Network Security
-Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
 Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files,"Dec 24, 2026",Web Security / Cyber Attacks
 "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner","Dec 23, 2026",Vulnerability / Artificial Intelligence
-Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
 "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords","Dec 23, 2026",Cybercrime / Malware
 Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords,"Dec 23, 2026",Database Security / Vulnerability
 Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code,"Dec 23, 2026",Vulnerability / Server Security
-Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware,"Dec 23, 2026",Artificial Intelligence / Malware
-DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers,"Dec 23, 2026",Vulnerability / Network Security
-"548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability","Dec 23, 2026",Linux / Vulnerability
-Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach,"Dec 23, 2026",Cloud Security / Data Breach
-Why Helpdesk Verification Has to Work Both Ways,"Dec 23, 2026",AI Security / Enterprise Security
-"Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets","Dec 23, 2026",Web Security / Cybercrime
-Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins,"Dec 23, 2026",Cloud Security / Data Breach
-WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats,"Dec 23, 2026",Encryption / Data Privacy
