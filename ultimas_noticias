@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups,"Dec 28, 2026",Vulnerability / Server Security
+"Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved","Dec 28, 2026",Data Breach / AI Security
+Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled,"Dec 28, 2026",Vulnerability / Software Security
+Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
+Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public,"Dec 28, 2026",Vulnerability / Cloud Security
+Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks,"Dec 28, 2026",Linux / Vulnerability
+Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
 "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs","Dec 26, 2026",Data Breach / Payment Security
 "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data","Dec 26, 2026",Web Security / Data Breach
 "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects","Dec 25, 2026",Cryptocurrency / Cybercrime
-Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
 "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites","Dec 25, 2026",WordPress / Web Security
 Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds,"Dec 25, 2026",Cryptocurrency / Cybercrime
-Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
 "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version","Dec 25, 2026",Vulnerability / Container Security
 Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords,"Dec 25, 2026",Malware / Cyber Espionage
 "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track","Dec 25, 2026",Vulnerability / Web Server Security
 iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap,"Dec 25, 2026",Mobile Security / Wireless Security
 Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL,"Dec 25, 2026",Supply Chain Security / Open Source
 Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian,"Dec 25, 2026",Linux / Supply Chain Attacks
-PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers,"Dec 24, 2026",Cyber Attacks / Vulnerability
-"Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals","Dec 24, 2026",Web Security / Threat Intelligence
-"ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories","Dec 24, 2026",Hacking News / Cybersecurity
-Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure,"Dec 24, 2026",Cloud Security / Vulnerability
-"Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw","Dec 24, 2026",Zero-Day / Vulnerability
