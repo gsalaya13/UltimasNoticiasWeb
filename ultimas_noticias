@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
-Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups,"Dec 28, 2026",Vulnerability / Server Security
-"Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved","Dec 28, 2026",Data Breach / AI Security
-Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled,"Dec 28, 2026",Vulnerability / Software Security
+"New ""BunkerBuster"" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules","Dec 29, 2026",Linux / Server Security
+Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code,"Dec 29, 2026",Vulnerability / Web Security
+A Defensive Framework to Mitigate Agentic Attacks,"Dec 29, 2026",AI Security / Threat Detection
 Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
-Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public,"Dec 28, 2026",Vulnerability / Cloud Security
-Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks,"Dec 28, 2026",Linux / Vulnerability
+"CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws","Dec 29, 2026",Network Security / Enterprise Security
+Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages,"Dec 29, 2026",Artificial Intelligence / Vulnerability
 Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
-"Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs","Dec 26, 2026",Data Breach / Payment Security
-"WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data","Dec 26, 2026",Web Security / Data Breach
-"INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects","Dec 25, 2026",Cryptocurrency / Cybercrime
-"Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites","Dec 25, 2026",WordPress / Web Security
-Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds,"Dec 25, 2026",Cryptocurrency / Cybercrime
-"Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version","Dec 25, 2026",Vulnerability / Container Security
-Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords,"Dec 25, 2026",Malware / Cyber Espionage
-"Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track","Dec 25, 2026",Vulnerability / Web Server Security
-iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap,"Dec 25, 2026",Mobile Security / Wireless Security
-Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL,"Dec 25, 2026",Supply Chain Security / Open Source
-Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian,"Dec 25, 2026",Linux / Supply Chain Attacks
+Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers,"Dec 29, 2026",Zero-Day / Cyber Attacks
+"Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One","Dec 29, 2026",Supply Chain Security / Data Breach
+"Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation","Dec 29, 2026",Data Breach / Enterprise Security
+PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution,"Dec 29, 2026",Vulnerability / Cyber Attack
+What Happens When Security Teams Give AI a Goal Instead of a Task,"Dec 29, 2026",Security Automation / Threat Detection
+Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens,"Dec 29, 2026",DevSecOps / Supply Chain Security
+mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server,"Dec 29, 2026",Email Security / Vulnerability
+"⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More","Dec 28, 2026",Cybersecurity News / Hacking
+"React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget","Dec 28, 2026",AI Security / Cyber Attacks
+Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation,"Dec 28, 2026",Supply Chain Attacks / Malware
+CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo,"Dec 28, 2026",Malware / Developer Security
