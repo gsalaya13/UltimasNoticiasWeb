@@ -1,19 +1,19 @@
 Noticia,Fecha_Publicacion,Hashtags
+New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions,"Dec 30, 2026",Malware / Windows Security
+Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos,"Dec 30, 2026",Mobile Security / Malware
+"CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach","Dec 30, 2026",Cyber Attacks / Vulnerability
+Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
+"Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials","Dec 30, 2026",Data Breach / Vulnerability
+Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack,"Dec 29, 2026",AI Security / Data Breach
+Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
+"Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code","Dec 29, 2026",Artificial Intelligence / Mobile Security
+QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough,"Dec 29, 2026",Vulnerability / Cloud Security
 "New ""BunkerBuster"" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules","Dec 29, 2026",Linux / Server Security
 Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code,"Dec 29, 2026",Vulnerability / Web Security
 A Defensive Framework to Mitigate Agentic Attacks,"Dec 29, 2026",AI Security / Threat Detection
-Agent360: Know Which Agents Hold Access You Never Meant to Grant,,AI Agent Security
-"CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws","Dec 29, 2026",Network Security / Enterprise Security
+"CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws","Dec 29, 2026",Network Security / Enterprise Security
 Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages,"Dec 29, 2026",Artificial Intelligence / Vulnerability
-Gartner® Research: Six Actions to Optimize CTEM for AI-Augmented Threats,,Exposure Management / Vulnerability
 Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers,"Dec 29, 2026",Zero-Day / Cyber Attacks
 "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One","Dec 29, 2026",Supply Chain Security / Data Breach
 "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation","Dec 29, 2026",Data Breach / Enterprise Security
 PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution,"Dec 29, 2026",Vulnerability / Cyber Attack
-What Happens When Security Teams Give AI a Goal Instead of a Task,"Dec 29, 2026",Security Automation / Threat Detection
-Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens,"Dec 29, 2026",DevSecOps / Supply Chain Security
-mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server,"Dec 29, 2026",Email Security / Vulnerability
-"⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More","Dec 28, 2026",Cybersecurity News / Hacking
-"React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget","Dec 28, 2026",AI Security / Cyber Attacks
-Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation,"Dec 28, 2026",Supply Chain Attacks / Malware
-CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo,"Dec 28, 2026",Malware / Developer Security
